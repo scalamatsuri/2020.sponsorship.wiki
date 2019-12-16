@@ -1,4 +1,4 @@
-# Webサイト掲載（ロゴ）特典概要
+# 特典概要
 ## 対象スポンサー
 **全スポンサー**
 
@@ -7,6 +7,9 @@ ScalaMatsuriウェブサイトのトップページにロゴを掲載いたし�
 
 参考：2020年度の将軍スポンサーロゴ掲載予定場所
 [![Image from Gyazo](https://i.gyazo.com/d4c3fd8f3300b39497d278b1781ebedf.jpg)](https://gyazo.com/d4c3fd8f3300b39497d278b1781ebedf)
+
+参考：2019年度の将軍スポンサーロゴ掲載例 - http://2019.scalamatsuri.org/
+
 
 ## ご提出物
 以下の仕様を満たす、ScalaMatsuri Webサイトに掲載するロゴ画像と、ロゴ画像から遷移するリンク先URLをご送付ください。
