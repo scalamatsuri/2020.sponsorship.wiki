@@ -6,7 +6,10 @@
 当ウェブサイトに貴社サービスのご説明や求人情報など、ご希望の情報を掲載できます。求人情報以外でも、貴社サービスの紹介なども掲載していただけます。  
 プレーンテキストの他、<u>**リンクやスライドの埋め込み**</u>が可能になりました。
 
-参考：昨年の掲載例 - http://2019.scalamatsuri.org/notice/
+参考：今年の掲載予定イメージ
+[![Image from Gyazo](https://i.gyazo.com/fceb2f2bfa71d11ddd4d8f7644939199.png)](https://gyazo.com/fceb2f2bfa71d11ddd4d8f7644939199)
+
+昨年の掲載例 - http://2019.scalamatsuri.org/notice/
 
 ## ご提出物
 ScalaMatsuri Webサイトに掲載する以下の情報について、ご提出ください。
