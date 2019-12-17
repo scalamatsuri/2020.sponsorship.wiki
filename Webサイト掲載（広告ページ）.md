@@ -12,8 +12,10 @@
 - レイアウト崩れが発生する場合など、ご提出いただいたものをこちらで一部修正する可能性があります。ご了承ください。
 
 - 「本文掲載欄」で、利用できるHTMLタグは以下の通りです。
-  - a, em, ul, ol, li, img, p, blockquote, q
+  - a, em, ul, ol, li, img, p, blockquote, q, div
   - iframe (スライド埋め込み用、1つまで)
+    - SlideShareおよびSpeakerDeckについて、表示確認済みです。
+    - SpeakerDeckにアップロードされたスライドを埋め込む場合、SpeakerDeck公式サイトで生成できるembedタグは利用できません。[iframely](https://iframely.com/)で埋め込み用のタグを生成してください。
 
 
 参考：今年の掲載予定イメージ
