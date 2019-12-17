@@ -18,7 +18,7 @@
     - SpeakerDeckにアップロードされたスライドを埋め込む場合、SpeakerDeck公式サイトで生成できるembedタグは利用できません。[iframely](https://iframely.com/)で埋め込み用のタグを生成してください。
 
 
-参考：<a href="https://scalamatsuri.org/ja/sponsor/">今年の掲載予定イメージ</a>
+参考：<a href="https://scalamatsuri.org/ja/sponsor/">今年の掲載予定サンプル</a>
 
 <img src="https://i.gyazo.com/fbd8307926b458708b0ffee18a3e1b3c.png" width="600"/>
 
