@@ -30,5 +30,5 @@ Webサイト上の貴社アイコンからリンクする貴社WebサイトのUR
 https://forms.gle/fbSMV4MPZqd4Tm2a8
 
 ## 関連するFAQ
-- [[Web情報掲載について|FAQ#Web情報掲載について]]
+- [[Web掲載について|FAQ#Web掲載について]]
 - [[各特典共通|FAQ#各特典共通]]
