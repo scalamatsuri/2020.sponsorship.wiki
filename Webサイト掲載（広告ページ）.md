@@ -29,6 +29,7 @@ ScalaMatsuri Webサイトに掲載する以下の情報について、ご提出�
 貴社の技術情報として、広告ページ内に埋め込み(embed)たいスライドのHTMLタグです。
 スライドホスティングサイトなどで発行できる、embed用のHTMLタグ(iframe推奨)をお送りください。
 
+- スライドを埋め込むことについて、スライド作成者の同意を必ず得るようにしてください。
 - 埋め込めるスライドは一つです。複数埋め込むHTMLタグを提出された場合、最初のスライドのみ埋め込まれます。
 - 運営では、[SlideShare](https://www.slideshare.net/)および[SpeakerDeck](https://speakerdeck.com/)について、埋め込み表示を確認しております。
   - SlideShareのスライドを埋め込む場合、SlideShare公式サイトで生成できるembedタグをご送付ください。
