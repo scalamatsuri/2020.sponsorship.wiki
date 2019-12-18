@@ -34,7 +34,7 @@ ScalaMatsuri Webサイトに掲載する以下の情報について、ご提出�
 - 運営では、[SlideShare](https://www.slideshare.net/)および[SpeakerDeck](https://speakerdeck.com/)について、埋め込み表示を確認しております。
   - SlideShareのスライドを埋め込む場合、SlideShare公式サイトで生成できるembedタグをご送付ください。
   - SpeakerDeckにアップロードされたスライドを埋め込む場合、SpeakerDeck公式サイトで生成できるembedタグは利用できません。[iframely](https://iframely.com/)で埋め込み用のタグを生成してください。
-- その他のホスティングサービスを利用しているスライドを埋め込みたい場合は、できるだけiframeを利用してください。また、適切に表示されない可能性があることをご了承ください。
+- その他のホスティングサービスを利用しているスライドを埋め込みたい場合は、できるだけiframeを利用してください。適切に表示されない可能性があることをご了承ください。
 
 ## 期日
 **ご準備ができ次第**
