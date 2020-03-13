@@ -9,8 +9,8 @@
 |--|--|--|--|
 |全スポンサー|ご準備ができ次第|Webサイト掲載用ロゴ| https://forms.gle/HUYydijQnxgZBnF28 |
 |将軍・大老・大名|ご準備ができ次第|Webサイト掲載用広告ページ| https://forms.gle/rCZpX2nuoQSCmJCe8 |
-|将軍・大老|2020/3/31|印刷物用ロゴ| https://forms.gle/q17vutGUEunUFYJ7A |
-|将軍・大老・大名|2020/4/17|セッション間上映スライド素材| https://forms.gle/awXJVGb7vqvWXcyc8 |
+|将軍・大老|2020/8/31|印刷物用ロゴ| https://forms.gle/q17vutGUEunUFYJ7A |
+|将軍・大老・大名|2020/9/18|セッション間上映スライド素材| https://forms.gle/awXJVGb7vqvWXcyc8 |
 
 ## 各特典について
 
