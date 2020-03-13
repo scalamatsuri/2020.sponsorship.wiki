@@ -3,13 +3,10 @@
 **全スポンサー**
 
 ## 概要
-ScalaMatsuriウェブサイトのトップページにロゴを掲載いたします。将軍スポンサーはfirst view位置（下記画像参照）、その他のスポンサープランではトップページ下部に掲載いたします。 
+[ScalaMatsuriウェブサイト](https://scalamatsuri.org/ja/)のトップページにロゴを掲載いたします。将軍スポンサーはfirst view位置（下記画像参照）、その他のスポンサープランではトップページ下部に掲載いたします。 
 
-参考：2020年度の将軍スポンサーロゴ掲載予定場所
-[![Image from Gyazo](https://i.gyazo.com/d4c3fd8f3300b39497d278b1781ebedf.jpg)](https://gyazo.com/d4c3fd8f3300b39497d278b1781ebedf)
-
-参考：2019年度の将軍スポンサーロゴ掲載例 - http://2019.scalamatsuri.org/
-
+参考：2020年度 将軍スポンサーロゴ掲載例
+[![Image from Gyazo](https://i.gyazo.com/8db1b705e12270ff783ab5a7a460b3df.jpg)](https://gyazo.com/8db1b705e12270ff783ab5a7a460b3df)
 
 ## ご提出物
 以下の仕様を満たす、ScalaMatsuri Webサイトに掲載するロゴ画像と、ロゴ画像から遷移するリンク先URLをご送付ください。
