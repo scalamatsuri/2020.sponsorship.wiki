@@ -45,5 +45,4 @@ ScalaMatsuri Webサイトに掲載する以下の情報について、ご提出�
 https://forms.gle/fbSMV4MPZqd4Tm2a8
 
 ## 関連するFAQ
-- [[Web掲載について|FAQ#Web掲載について]]
 - [[各特典共通|FAQ#各特典共通]]
